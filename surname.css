@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#output {
+    width: 300px;
+    height: 120px;
+    border: 2px solid orange;
+    position: relative;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.letter {
+    position: absolute;
+    font-weight: bold;
+}
+
+/* LIGHT GREEN BUTTON */
+.blend-btn {
+    background-color: lightgreen;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}

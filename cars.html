@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vintage Cars Game</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="cars.css">
+
+    <!-- ✅ JavaScript linked correctly -->
+    <script src="cars.js" defer></script>
+</head>
+
+<body>
+  
+
+    <h1>Vintage Cars</h1>
+    <p>Guess which car belongs to which make?</p>
+
+    <!-- Main container with car info on left -->
+    <div id="main-container">
+        <!-- Left side: Car Info -->
+        <div id="car-info">
+            <h2>
+                <span id="car-name"></span> 
+                (<span id="car-type"></span>)
+            </h2>
+
+            <img 
+                id="car-img" 
+                class="hidden" 
+                src="" 
+                alt="Car Image"
+                width="300"
+            >
+        </div>
+    </div>
+
+    <!-- Guess Section -->
+    <div id="guess-ui">
+        <label for="make-list">Make:</label>
+
+        <select id="make-list"></select>
+
+        <button id="guess-btn" class="disabled" disabled>
+            Guess!
+        </button>
+
+        <!-- Score below the make dropdown -->
+        <div id="score">
+            <p>Correct guesses: <span id="correct">0</span></p>
+            <p>Total guesses: <span id="total">0</span></p>
+        </div>
+    </div>
+
+</body>
+</html>

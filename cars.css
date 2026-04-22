@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.disabled {
+    opacity: 0.5;
+}
+
+/* Main container - centers the car info */
+#main-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+/* Car info on the left */
+#car-info {
+    text-align: left;
+}
+
+/* Make image appear directly under text */
+#car-img {
+    display: block;
+    margin-top: 10px;
+}
+
+/* Guess UI section */
+#guess-ui {
+    margin-top: 20px;
+}
+
+/* Score below the make dropdown */
+#score {
+    margin-top: 15px;
+}
